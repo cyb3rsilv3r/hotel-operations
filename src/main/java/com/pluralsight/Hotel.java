@@ -29,7 +29,6 @@ public class Hotel {
         if (numberOfRooms > 0) {
         }
 
-
         return isSuite;
     }
 }//END OF HOTEL CLASS
